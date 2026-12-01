@@ -413,7 +413,7 @@
         "@types/node": "26.1.1",
         "@types/vscode": "^1.110.0",
         "esbuild": "^0.28.1",
-        "glob": "^13.0.6",
+        "glob": "^15.0.0",
         "typescript": "7.0.2"
     }
 }
